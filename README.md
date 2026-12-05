@@ -11,7 +11,11 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/tag-semantic-layers-dark.svg"><img src=".github/badges/tag-semantic-layers-light.svg" alt="semantic layers" height="26"></picture>
 </p>
 
-I'm a principal content designer at Microsoft, working on agent experiences in Microsoft Fabric. I design how agents report status, ask for approval, explain failures and hand work back to people. I've spent 14 years in UX, from voice experiences for AT&T, American Express, Bank of America and Verizon to autonomous data agents today. With a data science background (Carnegie Mellon), I prototype in code and work in the same repos as my engineering partners.
+**I build the content systems that make AI products clear and trustworthy, and I write what those products say to people.**
+
+I'm a principal content designer at Microsoft, working on agent experiences in Microsoft Fabric. I design how an agent reports status, asks for approval, explains a failure and hands work back to a person. Then I make that writing testable, with rubrics, LLM judges and checks that run before anything ships.
+
+I've spent 15 years in UX, from personalized video for AT&T and American Express to autonomous data agents today. With a data science background (Carnegie Mellon), I prototype in code and work in the same repos as my engineering partners.
 
 Portfolio: **[aiwithjen.com](https://aiwithjen.com)**
 
@@ -38,12 +42,12 @@ Illustrative patterns from my practice: what happened, what it affects and what 
 ### Open-source work
 
 <p align="center">
+  <a href="https://github.com/jkelleman/lintel"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-lintel-dark.svg"><img src=".github/badges/project-lintel-light.svg" alt="lintel: A prose linter that grows into agent evals" width="405"></picture></a>
   <a href="https://github.com/jkelleman/support-agent-pattern-library"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-support-agent-pattern-library-dark.svg"><img src=".github/badges/project-support-agent-pattern-library-light.svg" alt="support-agent-pattern-library: Conversation patterns for customer support agents" width="405"></picture></a>
   <a href="https://github.com/jkelleman/multilingual-voice-guide"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-multilingual-voice-guide-dark.svg"><img src=".github/badges/project-multilingual-voice-guide-light.svg" alt="multilingual-voice-guide: Voice and tone guidance for agents across languages" width="405"></picture></a>
   <a href="https://github.com/jkelleman/omnigent-agent-session-patterns/tree/agent-session-patterns"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-omnigent-agent-session-patterns-dark.svg"><img src=".github/badges/project-omnigent-agent-session-patterns-light.svg" alt="omnigent-agent-session-patterns: A design study of how people approve, unblock and trust coding agents" width="405"></picture></a>
   <a href="https://github.com/jkelleman/fabric-agent-canvas"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-fabric-agent-canvas-dark.svg"><img src=".github/badges/project-fabric-agent-canvas-light.svg" alt="fabric-agent-canvas: React components for human-in-the-loop agent interfaces" width="405"></picture></a>
   <a href="https://github.com/jkelleman/golden-dataset-kit"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-golden-dataset-kit-dark.svg"><img src=".github/badges/project-golden-dataset-kit-light.svg" alt="golden-dataset-kit: A kit for building golden datasets to evaluate agents" width="405"></picture></a>
-  <a href="https://github.com/jkelleman/lintel"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-lintel-dark.svg"><img src=".github/badges/project-lintel-light.svg" alt="lintel: A prose linter that grows into agent evals" width="405"></picture></a>
   <a href="https://github.com/jkelleman/prompt-ops-eval-harness"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-prompt-ops-eval-harness-dark.svg"><img src=".github/badges/project-prompt-ops-eval-harness-light.svg" alt="prompt-ops-eval-harness: Catches hallucinated columns and unsafe writes before an agent's plan runs" width="405"></picture></a>
   <a href="https://github.com/jkelleman/semantic-metrics-modeling-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-semantic-metrics-modeling-assistant-dark.svg"><img src=".github/badges/project-semantic-metrics-modeling-assistant-light.svg" alt="semantic-metrics-modeling-assistant: An MCP agent for governed metric definitions with trust scoring" width="405"></picture></a>
   <a href="https://github.com/jkelleman/ai-assisted-insights-agent"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/project-ai-assisted-insights-agent-dark.svg"><img src=".github/badges/project-ai-assisted-insights-agent-light.svg" alt="ai-assisted-insights-agent: Turns plain-language questions into reproducible insights with quality checks" width="405"></picture></a>
@@ -51,7 +55,7 @@ Illustrative patterns from my practice: what happened, what it affects and what 
 
 ### Tools I use
 
-Python · TypeScript · React · SQL · MCP · Git and GitHub · Figma · automated tests
+Python · TypeScript · React · SQL · MCP · Git and GitHub · Figma · Automated tests
 
 ### Get in touch
 
