@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aiwithjen.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/header-dark.svg"><img src=".github/badges/header-light.svg" alt="Jen Kelleman. I design the language layer of AI systems." width="100%"></picture></a>
+  <a href="https://aiwithjen.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/header-dark.svg"><img src=".github/badges/header-light.svg" alt="Jen Kelleman. I build the content systems behind clear, trustworthy AI." width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -8,10 +8,10 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/tag-content-as-code-dark.svg"><img src=".github/badges/tag-content-as-code-light.svg" alt="content as code" height="26"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/tag-errors-recovery-dark.svg"><img src=".github/badges/tag-errors-recovery-light.svg" alt="errors & recovery" height="26"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/tag-evals-dark.svg"><img src=".github/badges/tag-evals-light.svg" alt="evals" height="26"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/tag-semantic-layers-dark.svg"><img src=".github/badges/tag-semantic-layers-light.svg" alt="semantic layers" height="26"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/tag-content-architecture-dark.svg"><img src=".github/badges/tag-content-architecture-light.svg" alt="content architecture" height="26"></picture>
 </p>
 
-**I build the content systems that make AI products clear and trustworthy, and I write what those products say to people.**
+**I design how AI agents talk to people, and I build the content systems that keep them accurate, consistent and testable.**
 
 I'm a principal content designer at Microsoft, working on agent experiences in Microsoft Fabric. I design how an agent reports status, asks for approval, explains a failure and hands work back to a person. Then I make that writing testable, with rubrics, LLM judges and checks that run before anything ships.
 
@@ -22,14 +22,12 @@ Portfolio: **[aiwithjen.com](https://aiwithjen.com)**
 ### Selected results
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/result-1-dark.svg"><img src=".github/badges/result-1-light.svg" alt="3,785 monthly users of the pipeline error Copilot" width="162"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/result-2-dark.svg"><img src=".github/badges/result-2-light.svg" alt="6 agent task states with approved copy" width="162"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/result-3-dark.svg"><img src=".github/badges/result-3-light.svg" alt="6 content contracts, enforced by tests" width="162"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/result-4-dark.svg"><img src=".github/badges/result-4-light.svg" alt="Approval scopes cut from 10+ to 3 in the Omnigent study" width="162"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/badges/result-5-dark.svg"><img src=".github/badges/result-5-light.svg" alt="94% tool-calling accuracy on a semantic layer" width="162"></picture>
 </p>
 
-### Language as infrastructure
+### Content as infrastructure
 
 Illustrative patterns from my practice: what happened, what it affects and what the person can do next.
 
