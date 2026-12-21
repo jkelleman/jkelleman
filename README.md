@@ -27,7 +27,7 @@ Tools I built to design and test what AI agents say. Most run in your browser on
   <a href="https://github.com/jkelleman/semantic-metrics-modeling-assistant"><img src="https://raw.githubusercontent.com/jkelleman/semantic-metrics-modeling-assistant/main/assets/card.png" alt="Metric definitions a team can trust" width="49%"></a>
 </p>
 
-Also on GitHub: a [design study of how people approve and trust coding agents](https://github.com/jkelleman/omnigent-agent-session-patterns/tree/agent-session-patterns), and an [insights agent](https://github.com/jkelleman/ai-assisted-insights-agent) that turns plain-language questions into reproducible answers.
+Also on GitHub: a [design study of how people approve and trust coding agents](https://github.com/jkelleman/omnigent-agent-session-patterns/tree/agent-session-patterns), and an [insights agent](https://github.com/jkelleman/ai-assisted-insights-agent) that turns plain-language questions into reproducible answers. 
 
 ### Tools I use
 
