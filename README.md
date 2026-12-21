@@ -4,10 +4,10 @@
 
 I'm a content designer, content architect and product builder for AI agents. I design what an agent says, structure the content it reads, and build the tests that decide whether it ships.
 
-I'm a principal content designer at Microsoft and the founding content designer of Microsoft Fabric's first autonomous data engineering agent, now in public preview. Before that: 15+ years on the words people act on, at CVS Health, John Hancock, SundaySky and Gwynnie Bee.
+I'm a principal content designer at Microsoft and the founding content designer of Microsoft Fabric's first autonomous data engineering agent, now in public preview. Before that: 15+ years on the words people act on, at CVS Health, John Hancock, SundaySky and Stealth Startup.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/profile/results-dark.png"><img src=".github/profile/results-light.png" alt="Results: 40K+ Fabric customers can use the Copilot error help I wrote with my team. 11.5M store availability clicks in six months on CVS.com, using the stock states I wrote. 200%+ mobile conversion growth at Gwynnie Bee, with copy for an early AI fit tool." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/profile/results-dark.png"><img src=".github/profile/results-light.png" alt="Results: 40K+ Fabric customers can use the Copilot error help I wrote with my team. 11.5M store availability clicks in six months on CVS.com, using the stock states I wrote. 200%+ mobile conversion growth at Stealth Startup, with copy for an early AI fit tool." width="100%"></picture>
 </p>
 
 ### Open-source demos
