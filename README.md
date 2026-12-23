@@ -55,9 +55,15 @@ Content standards, voice guides and semantic layers that an agent reads before i
 
 [Working With Robots](https://github.com/jkelleman/working-with-robots), a design concept for a robotic pick station · [Cuecast](https://github.com/jkelleman/cuecast), show-tunes radio with three AI hosts · [Ex-Eraser](https://github.com/jkelleman/ex-eraser-photo-app), a calm photo app concept for after a breakup · [Stack-a-Face](https://github.com/jkelleman/stack-a-face), stacked reaction GIFs, just for fun
 
-### Tools I use
+### Tech stack and skills
 
-Python · TypeScript · React · SQL · MCP · Git and GitHub · Figma · Automated tests
+- **AI and LLMs:** Agentic AI, multi-agent systems, LLM evaluation, LLM-as-a-judge, golden datasets, prompt and context engineering, RAG, vector databases, OpenAI API, MCP servers, Claude Code, Copilot
+- **AI product management:** AI product strategy, problem framing, rapid prototyping, AI evals and failure-mode analysis, agent guardrails, human-in-the-loop design, user research, stakeholder alignment, RACIs and decision rights, launch and go-to-market
+- **Languages and frameworks:** Python, TypeScript, React, Vite, SQL, FastAPI
+- **Data and analytics:** Microsoft Fabric, data pipelines, semantic layers, n8n, Google Analytics, Adobe Analytics, SEMrush
+- **Testing and delivery:** Automated tests, Playwright, GitHub Actions CI, Git and GitHub, VS Code, Jira, Confluence, Rovo, Loom
+- **Content platforms:** Contentful, AEM, WordPress, HubSpot, Salesforce, Marketo
+- **Design, research and accessibility:** Figma, InVision, Miro, UserTesting, WCAG
 
 ### Get in touch
 
