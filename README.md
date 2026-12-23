@@ -14,22 +14,46 @@ I've spent 15+ years in content and conversation design, including 7+ years on L
 
 ### Open-source demos
 
-Tools I built to design and test what AI agents say. Most run in your browser on sample data. All of them are at [aiwithjen.com/code](https://aiwithjen.com/code).
+Tools I built for AI evaluation, conversation design and AI content design. Most run in your browser on sample data. All of them are at [aiwithjen.com/code](https://aiwithjen.com/code).
+
+#### AI evaluation and LLM-as-a-judge
+
+Evals, golden datasets, guardrails and release gates that decide whether an agent's replies are ready to ship.
 
 <p align="center">
   <a href="https://github.com/jkelleman/lintel"><img src="https://raw.githubusercontent.com/jkelleman/lintel/main/docs/assets/card.png" alt="Lintel: a release gate for agent replies" width="49%"></a>
-  <a href="https://github.com/jkelleman/listing-highlight-evals"><img src="https://raw.githubusercontent.com/jkelleman/listing-highlight-evals/main/assets/card.png" alt="A fact-checker for AI-written listings" width="49%"></a>
   <a href="https://github.com/jkelleman/golden-dataset-kit"><img src="https://raw.githubusercontent.com/jkelleman/golden-dataset-kit/main/assets/card.png" alt="A test set for an AI grader" width="49%"></a>
+  <a href="https://github.com/jkelleman/listing-highlight-evals"><img src="https://raw.githubusercontent.com/jkelleman/listing-highlight-evals/main/assets/card.png" alt="A fact-checker for AI-written listings" width="49%"></a>
+  <a href="https://github.com/jkelleman/prompt-ops-eval-harness"><img src="https://raw.githubusercontent.com/jkelleman/prompt-ops-eval-harness/main/assets/card.png" alt="Guardrails for a data agent's plans" width="49%"></a>
+</p>
+
+#### Conversation design for AI agents and voice
+
+Dialog flows, error recovery and human-in-the-loop handoffs for chatbots, voice assistants and agent screens.
+
+<p align="center">
   <a href="https://github.com/jkelleman/support-agent-pattern-library"><img src="https://raw.githubusercontent.com/jkelleman/support-agent-pattern-library/main/assets/card.png" alt="Conversation patterns for a support agent" width="49%"></a>
   <a href="https://github.com/jkelleman/alexa-prototype"><img src="https://raw.githubusercontent.com/jkelleman/alexa-prototype/main/assets/card.png" alt="First Words: voice onboarding for Alexa" width="49%"></a>
   <a href="https://github.com/jkelleman/agent-handoff-canvas"><img src="https://raw.githubusercontent.com/jkelleman/agent-handoff-canvas/main/assets/card.png" alt="Handoff screens for a cloud agent" width="49%"></a>
-  <a href="https://github.com/jkelleman/ai-content-design-handbook"><img src="https://raw.githubusercontent.com/jkelleman/ai-content-design-handbook/main/assets/card.png" alt="A handbook for writing in AI products" width="49%"></a>
-  <a href="https://github.com/jkelleman/multilingual-voice-guide"><img src="https://raw.githubusercontent.com/jkelleman/multilingual-voice-guide/main/assets/card.png" alt="One support voice in five languages" width="49%"></a>
-  <a href="https://github.com/jkelleman/prompt-ops-eval-harness"><img src="https://raw.githubusercontent.com/jkelleman/prompt-ops-eval-harness/main/assets/card.png" alt="Guardrails for a data agent's plans" width="49%"></a>
-  <a href="https://github.com/jkelleman/semantic-metrics-modeling-assistant"><img src="https://raw.githubusercontent.com/jkelleman/semantic-metrics-modeling-assistant/main/assets/card.png" alt="Metric definitions a team can trust" width="49%"></a>
+  <a href="https://github.com/jkelleman/omnigent-agent-session-patterns/tree/agent-session-patterns"><img src=".github/profile/cards/agent-session-patterns.png" alt="How people approve and trust coding agents" width="49%"></a>
+  <a href="https://github.com/jkelleman/wedding-planning-agent"><img src=".github/profile/cards/wedding-planning-agent.png" alt="A planning agent that explains its picks" width="49%"></a>
+  <a href="https://github.com/jkelleman/live-event-surge-playbook"><img src=".github/profile/cards/live-event-surge-playbook.png" alt="Support messages for a live-event outage" width="49%"></a>
 </p>
 
-Also on GitHub: a [design study of how people approve and trust coding agents](https://github.com/jkelleman/omnigent-agent-session-patterns/tree/agent-session-patterns), and an [insights agent](https://github.com/jkelleman/ai-assisted-insights-agent) that turns plain-language questions into reproducible answers.
+#### AI content design and content architecture
+
+Content standards, voice guides and semantic layers that an agent reads before it answers.
+
+<p align="center">
+  <a href="https://github.com/jkelleman/ai-content-design-handbook"><img src="https://raw.githubusercontent.com/jkelleman/ai-content-design-handbook/main/assets/card.png" alt="A handbook for writing in AI products" width="49%"></a>
+  <a href="https://github.com/jkelleman/multilingual-voice-guide"><img src="https://raw.githubusercontent.com/jkelleman/multilingual-voice-guide/main/assets/card.png" alt="One support voice in five languages" width="49%"></a>
+  <a href="https://github.com/jkelleman/semantic-metrics-modeling-assistant"><img src="https://raw.githubusercontent.com/jkelleman/semantic-metrics-modeling-assistant/main/assets/card.png" alt="Metric definitions a team can trust" width="49%"></a>
+  <a href="https://github.com/jkelleman/ai-assisted-insights-agent"><img src=".github/profile/cards/ai-assisted-insights-agent.png" alt="Data answers with SQL you can check" width="49%"></a>
+</p>
+
+#### Prototypes and side projects
+
+[Working With Robots](https://github.com/jkelleman/working-with-robots), a design concept for a robotic pick station · [Cuecast](https://github.com/jkelleman/cuecast), show-tunes radio with three AI hosts · [Ex-Eraser](https://github.com/jkelleman/ex-eraser-photo-app), a calm photo app concept for after a breakup · [Stack-a-Face](https://github.com/jkelleman/stack-a-face), stacked reaction GIFs, just for fun
 
 ### Tools I use
 
