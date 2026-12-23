@@ -57,11 +57,11 @@ Content standards, voice guides and semantic layers that an agent reads before i
 
 ### Tech stack and skills
 
-- **AI and LLMs:** Agentic AI, multi-agent systems, LLM evaluation, LLM-as-a-judge, golden datasets, prompt and context engineering, RAG, vector databases, OpenAI API, MCP servers, Claude Code, Copilot
+- **AI and LLMs:** Agentic AI, multi-agent systems, LLM evaluation, LLM-as-a-judge, golden datasets, prompt and context engineering, RAG, vector databases, OpenAI API, MCP servers, Claude Code, Cursor, Copilot
 - **AI product management:** AI product strategy, problem framing, rapid prototyping, AI evals and failure-mode analysis, agent guardrails, human-in-the-loop design, user research, stakeholder alignment, RACIs and decision rights, launch and go-to-market
-- **Languages and frameworks:** Python, TypeScript, React, Vite, SQL, FastAPI
-- **Data and analytics:** Microsoft Fabric, data pipelines, semantic layers, n8n, Google Analytics, Adobe Analytics, SEMrush
-- **Testing and delivery:** Automated tests, Playwright, GitHub Actions CI, Git and GitHub, VS Code, Jira, Confluence, Rovo, Loom
+- **Languages and frameworks:** Python, TypeScript, React, Vite, SQL, FastAPI, Streamlit
+- **Data and analytics:** Microsoft Fabric, data pipelines, semantic layers, n8n, Google Analytics, Adobe Analytics, Amplitude, A/B testing, SEMrush
+- **Testing and delivery:** Automated tests, Playwright, GitHub Actions CI, Vercel, Git and GitHub, VS Code, Jira, Confluence, Rovo, Loom
 - **Content platforms:** Contentful, AEM, WordPress, HubSpot, Salesforce, Marketo
 - **Design, research and accessibility:** Figma, InVision, Miro, UserTesting, WCAG
 
