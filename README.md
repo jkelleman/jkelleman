@@ -57,7 +57,7 @@ Content standards, voice guides and semantic layers that an agent reads before i
 
 ### Tech stack and skills
 
-- **AI and LLMs:** Agentic AI, multi-agent systems, LLM evaluation, LLM-as-a-judge, golden datasets, prompt and context engineering, RAG, vector databases, OpenAI API, MCP servers, Claude Code, Cursor, Copilot
+- **AI and LLMs:** Agentic AI, agentic content engineering, AI content architecture, multi-agent systems, LLM evaluation, LLM-as-a-judge, golden datasets, prompt and context engineering, RAG, vector databases, OpenAI API, MCP servers, Claude Code, Cursor, Copilot
 - **AI product management:** AI product strategy, problem framing, rapid prototyping, AI evals and failure-mode analysis, agent guardrails, human-in-the-loop design, user research, stakeholder alignment, RACIs and decision rights, launch and go-to-market
 - **Languages and frameworks:** Python, TypeScript, React, Vite, SQL, FastAPI, Streamlit
 - **Data and analytics:** Microsoft Fabric, data pipelines, semantic layers, n8n, Google Analytics, Adobe Analytics, Amplitude, A/B testing, SEMrush
